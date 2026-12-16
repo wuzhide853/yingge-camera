@@ -1,0 +1,24 @@
+映格实验室 1.2-lab
+MediaPipe SelfieMulticlass 256x256 (float32), Google, model version 1. Apache License 2.0.
+Artifact: https://storage.googleapis.com/mediapipe-models/image_segmenter/selfie_multiclass_256x256/float32/1/selfie_multiclass_256x256.tflite
+Model card: https://storage.googleapis.com/mediapipe-assets/Model%20Card%20Multiclass%20Segmentation.pdf
+SHA-256 c6748b1253a99067ef71f7e26ca71096cd449baefa8f101900ea23016507e0e0
+The unmodified model is used via TensorFlow Lite. The Apache License text is included in TensorFlow-LICENSE.txt.
+
+Android GPUImage Plus, org.wysaid:gpuimage-plus:3.2.2-16k-min. MIT.
+Repository: https://github.com/wysaid/android-gpuimage-plus
+Artifact repository revision: ca38922d5d46f30a1a05e10f9ff6f5945132c812
+AAR SHA-256 4667cdf5ffe4e979a3b7dc95854b9f04b0a0a6d39699acf5c4d69438b709a2a9
+License: GPUImagePlus-LICENSE.txt. The application supplies its own filter configurations.
+
+Existing scene classification: Google EfficientNet-Lite0, TensorFlow Lite 2.14.0 (Apache 2.0).
+
+Subject detection: TensorFlow quantized COCO SSD MobileNet v1 (2018-06-29), unmodified detect.tflite packaged as subject.tflite.
+Artifact: https://storage.googleapis.com/download.tensorflow.org/models/tflite/coco_ssd_mobilenet_v1_1.0_quant_2018_06_29.zip
+SHA-256 e4b118e5e4531945de2e659742c7c590f7536f8d0ed26d135abcfe83b4779d13
+
+llama.cpp b12950, MIT. See llama-LICENSE.txt.
+https://github.com/ggml-org/llama.cpp/releases/tag/b12950
+Android ARM64 CPU runtime. The multimodal executable is packaged as libluma-vision.so.
+Optional Qwen3-VL weights are imported separately and verified in LocalVision.
+https://huggingface.co/Qwen/Qwen3-VL-2B-Instruct-GGUF
